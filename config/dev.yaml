@@ -1,0 +1,20 @@
+grpc:
+ server:
+  name: "interactive"
+  port: "8090"
+  etcdAddrs:
+   - "localhost:2379"
+
+
+db:
+ dsn: "root:root@tcp(localhost:3306)/coinhub"
+
+redis:
+  addr: "localhost:6379"
+
+log:
+  debug: false
+
+kafka:
+ addrs:
+  - "localhost:9094"
